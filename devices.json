@@ -12,6 +12,17 @@
       "notes": "Requires 3-button / gesture NavigationBar fix (frameworks/base commit 3a8b1ea)."
     },
     {
+      "codename": "bullhead",
+      "name": "Nexus 5X",
+      "oem": "Google / LG",
+      "android": "Android 15 (lineage-22.2)",
+      "ram": "2 GB",
+      "kernel": "Linux 3.10",
+      "status": "Active Bringup",
+      "maintainer": "DumbOS Team",
+      "notes": "Includes Linux 3.10 compatibility patches (cgroup v2, non-PSI LMKD, legacy netd) and built-in 4-core BLOD toggle (/cache/blod) in Lineage Recovery."
+    },
+    {
       "codename": "serrano3gxx",
       "name": "Galaxy S4 Mini (3G)",
       "oem": "Samsung",
