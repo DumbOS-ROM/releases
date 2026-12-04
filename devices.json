@@ -32,6 +32,17 @@
       "status": "Boot Verified",
       "maintainer": "DumbOS Team",
       "notes": "Use DUMBOS_STRIP_GMSCORE_ABI=true (~180 MiB /system saved). Native vmpressure LMKD."
+    },
+    {
+      "codename": "hammerhead",
+      "name": "Nexus 5",
+      "oem": "Google / LG",
+      "android": "Android 13 (lineage-20.0)",
+      "ram": "2 GB",
+      "kernel": "Linux 3.4",
+      "status": "Boot & Camera Verified",
+      "maintainer": "DumbOS Team",
+      "notes": "Requires 1.5 GB /system repartition (1536000512 bytes). Includes WallpaperManager NPE guard, OutputConfiguration/CaptureRequest Camera2 parceling fixes, and DumbOS OnePlus Slate fonts."
     }
   ]
 }
