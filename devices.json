@@ -43,6 +43,17 @@
       "status": "Boot & Camera Verified",
       "maintainer": "DumbOS Team",
       "notes": "Requires 1.5 GB /system repartition (1536000512 bytes). Includes WallpaperManager NPE guard, OutputConfiguration/CaptureRequest Camera2 parceling fixes, and DumbOS OnePlus Slate fonts."
+    },
+    {
+      "codename": "dandelion",
+      "name": "Redmi 9A",
+      "oem": "Xiaomi",
+      "android": "Android 13 (lineage-20.0)",
+      "ram": "2/3/4 GB",
+      "kernel": "Linux 4.19",
+      "status": "Boot Verified",
+      "maintainer": "DumbOS Team",
+      "notes": "Blossom family build for Redmi 9A (dandelion) only. Includes charging/battery gauge fix: charge no longer stops at 88% and reaches 100% (verified on device)."
     }
   ]
 }
